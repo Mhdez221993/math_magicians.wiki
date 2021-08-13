@@ -12,9 +12,10 @@ Basic Concepts
 
 * React Components  [w3schools](https://www.w3schools.com/react/react_components.asp)  [React-docs](https://reactjs.org/docs/components-and-props.html)  [geeksforgeeks](https://www.geeksforgeeks.org/reactjs-components/) [geeksforgeeks-2](https://www.geeksforgeeks.org/reactjs-components-set-2/)
 
-* React Props  [w3schools](https://www.w3schools.com/react/react_props.asp)  [React-docs](https://reactjs.org/docs/components-and-props.html)  [geeksforgeeks](https://github.com/Mhdez221993/math-magicians/wiki/Home/_edit) [geeksforgeeks](https://www.geeksforgeeks.org/reactjs-props-set-2/)
+* React Props  [w3schools](https://www.w3schools.com/react/react_props.asp)  [React-docs](https://reactjs.org/docs/components-and-props.html)  [geeksforgeeks](https://github.com/Mhdez221993/math-magicians/wiki/Home/_edit) [geeksforgeeks-2](https://www.geeksforgeeks.org/reactjs-props-set-2/)
 
-* React State   [w3schools]()  [React-docs]()  [geeksforgeeks]()
+* React State   [w3schools](https://www.w3schools.com/react/react_state.asp)  [React-docs]()  [geeksforgeeks]()
+
 * React Lifecycle  [w3schools]()  [React-docs]()  [geeksforgeeks]()
 * React Events   [w3schools]()  [React-docs]()  [geeksforgeeks]()
 * React Forms   [w3schools]()  [React-docs]()  [geeksforgeeks]()
