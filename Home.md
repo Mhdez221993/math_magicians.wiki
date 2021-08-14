@@ -14,18 +14,27 @@ Basic Concepts
 
 * React Props  [w3schools](https://www.w3schools.com/react/react_props.asp)  [React-docs](https://reactjs.org/docs/components-and-props.html)  [geeksforgeeks](https://github.com/Mhdez221993/math-magicians/wiki/Home/_edit) [geeksforgeeks-2](https://www.geeksforgeeks.org/reactjs-props-set-2/)
 
-* React State   [w3schools](https://www.w3schools.com/react/react_state.asp)  [React-docs]()  [geeksforgeeks]()
+* React State   [w3schools](https://www.w3schools.com/react/react_state.asp)  [React-docs](https://reactjs.org/docs/state-and-lifecycle.html)  [geeksforgeeks](https://www.geeksforgeeks.org/reactjs-state-react/)
 
-* React Lifecycle  [w3schools]()  [React-docs]()  [geeksforgeeks]()
-* React Events   [w3schools]()  [React-docs]()  [geeksforgeeks]()
-* React Forms   [w3schools]()  [React-docs]()  [geeksforgeeks]()
-* React CSS   [w3schools]()  [React-docs]()  [geeksforgeeks]()
-* React Sass  [w3schools]()  [React-docs]()  [geeksforgeeks]()
-* React Conditional Rendering  [w3schools]()  [React-docs]()  [geeksforgeeks]()
-* Composition vs Inheritance   [w3schools]()  [React-docs]()  [geeksforgeeks]()
-* Lifting State Up   [w3schools]()  [React-docs]()  [geeksforgeeks]()
-* ReactJS Lists   [w3schools]()  [React-docs]()  [geeksforgeeks]()
-* ReactJS Keys  [w3schools]()  [React-docs]()  [geeksforgeeks]()
+* React Lifecycle  [w3schools](https://www.w3schools.com/react/react_lifecycle.asp)  [React-docs](https://reactjs.org/docs/state-and-lifecycle.html)  [geeksforgeeks](https://www.geeksforgeeks.org/reactjs-lifecycle-components/)
+
+* React Events   [w3schools](https://www.w3schools.com/react/react_events.asp)  [React-docs](https://reactjs.org/docs/handling-events.html)  [geeksforgeeks]()
+
+* React Forms   [w3schools](https://www.w3schools.com/react/react_forms.asp)  [React-docs](https://reactjs.org/docs/forms.html)  [geeksforgeeks](https://www.geeksforgeeks.org/reactjs-forms/)
+
+* React CSS   [w3schools](https://www.w3schools.com/react/react_css.asp)
+
+* React Sass  [w3schools](https://www.w3schools.com/react/react_sass.asp)
+
+* React Conditional Rendering   [React-docs](https://reactjs.org/docs/conditional-rendering.html)  [geeksforgeeks](https://www.geeksforgeeks.org/reactjs-conditional-rendering/)
+
+* Composition vs Inheritance   [React-docs](https://reactjs.org/docs/composition-vs-inheritance.html)
+
+* Lifting State Up  [React-docs](https://reactjs.org/docs/lifting-state-up.html)
+
+* ReactJS Lists   [React-docs](https://reactjs.org/docs/lists-and-keys.html)  [geeksforgeeks](https://www.geeksforgeeks.org/reactjs-lists/)
+
+* ReactJS Keys  [React-docs](https://reactjs.org/docs/lists-and-keys.html)  [geeksforgeeks](https://www.geeksforgeeks.org/reactjs-keys/)
 
 Advanced Concepts
 * React Accessibility  []()
@@ -55,4 +64,6 @@ Advanced Concepts
 * Lifting State up in ReactJS  []()
 
 Hooks
+
+DevTools [react-devtools](https://github.com/facebook/react/tree/main/packages/react-devtools)
 
