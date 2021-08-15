@@ -1,13 +1,15 @@
-* Introducing Hooks [React-docs]()  [geeksforgeeks]()
-* Hooks at a Glance
-* Using the State Hook
-* Using the Effect Hook
-* Rules of Hooks
-* Building Your Own Hooks
-* Hooks API Reference
-* ReactJS Custom Hooks
-* ReactJS useContext Hook
-* ReactJS useReducer Hook
-* ReactJS useRef Hook
-* ReactJS useLayoutEffect Hook
-* ReactJS useMemo Hook
+* Introducing Hooks [React-docs](https://reactjs.org/docs/hooks-intro.html)  [geeksforgeeks](https://www.geeksforgeeks.org/introduction-to-react-hooks/)
+
+* Hooks at a Glance [React-docs]()  [geeksforgeeks]()
+
+* Using the State Hook [React-docs]()  [geeksforgeeks]()
+* Using the Effect Hook [React-docs]()  [geeksforgeeks]()
+* Rules of Hooks [React-docs]()  [geeksforgeeks]()
+* Building Your Own Hooks [React-docs]()  [geeksforgeeks]()
+* Hooks API Reference [React-docs]()  [geeksforgeeks]()
+* ReactJS Custom Hooks [React-docs]()  [geeksforgeeks]()
+* ReactJS useContext Hook [React-docs]()  [geeksforgeeks]()
+* ReactJS useReducer Hook [React-docs]()  [geeksforgeeks]()
+* ReactJS useRef Hook [React-docs]()  [geeksforgeeks]()
+* ReactJS useLayoutEffect Hook [React-docs]()  [geeksforgeeks]()
+* ReactJS useMemo Hook [React-docs]()  [geeksforgeeks]()
